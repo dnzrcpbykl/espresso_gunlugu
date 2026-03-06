@@ -1,0 +1,7 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png" # İkon görselinin duracağı yer
+  # Android için Adaptive Icon desteği (Modern Android için şart)
+  adaptive_icon_background: "#FFF8E1" # Temamızdaki Krem rengi
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
