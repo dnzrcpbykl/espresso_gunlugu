@@ -1,69 +1,57 @@
-# ☕ Espresso Günlüğü
+# Espresso Günlüğü
 
-Kahve tariflerini adım adım gösteren ve demlediğin kahveleri puanlayıp not almanı sağlayan, Flutter ile yazılmış basit bir kahve uygulaması.
+<img src="docs/gorseller/kapak.png" alt="Espresso Günlüğü. Koyu kahverengi zemin üzerinde latte art yapılmış bir fincan ve uygulamanın adı." width="100%">
 
-*A simple Flutter app for coffee recipes and a personal brew log. — English summary below.*
+Klasik kahve tariflerini adım adım gösteren, demlediğin her kahveyi puanlayıp not almanı sağlayan sade bir kahve uygulaması.
 
-> **Durum:** MVP. Kayıtlar şimdilik yalnızca bellekte tutuluyor; uygulama kapanınca demleme günlüğü sıfırlanır.
+**Android, iOS ve masaüstü · Flutter · MVP aşamasında**
 
-## Özellikler
+Demleme kayıtları şimdilik yalnızca uygulama açıkken tutuluyor; kalıcı kayıt sıradaki adım.
 
-- **Kahve Reçeteleri** — Espresso ve Cappuccino gibi tarifler; görsel, malzeme listesi ve numaralı hazırlanış adımlarıyla.
-- **Demleme Günlüğüm** — Demlediğin kahveyi, kullandığın çekirdeği/bölgeyi, 5 üzerinden puanını ve tadım notlarını (sıcaklık, süre vb.) kaydet.
-- **İki dil** — Türkçe ve İngilizce arayüz (`flutter_localizations` + ARB dosyaları).
-- Alt menüyle iki sekme arasında geçiş, özel kahve temalı renk paleti.
+## Öne çıkan özellikler
 
-## Teknolojiler
+| Bölüm | İçerik |
+| --- | --- |
+| **Kahve reçeteleri** | Espresso ve Cappuccino tarifleri; görsel, malzeme listesi ve numaralı hazırlanış adımlarıyla |
+| **Demleme günlüğü** | Demlenen kahve, kullanılan çekirdek ya da bölge, 5 üzerinden puan ve tadım notları (sıcaklık, süre vb.) |
+| **İki dil** | Türkçe ve İngilizce arayüz |
+| **Kahve teması** | Espresso, karamel, krem ve kiremit tonlarından oluşan özel renk paleti |
 
-- Flutter / Dart (SDK `^3.11.1`)
-- Material 3, `flutter_localizations`, `intl`
-- `flutter_launcher_icons` (uygulama ikonu)
+## Yol haritası
 
-## Kurulum
+- [ ] Demleme kayıtlarını cihazda kalıcı saklama
+- [ ] Daha fazla demleme yöntemi: V60, Chemex, French press, Türk kahvesi
+- [ ] Ekranlardaki tüm metinleri çeviri dosyalarına taşıma
+- [ ] Ayarlar ekranı
+
+<details>
+<summary><b>Geliştirme</b></summary>
+
+<br>
+
+**Gereksinimler:** Flutter (Dart SDK `^3.11.1`)
 
 ```bash
 git clone https://github.com/dnzrcpbykl/espresso_gunlugu.git
 cd espresso_gunlugu
 flutter pub get
-flutter gen-l10n      # çeviri dosyalarını üretir
+flutter gen-l10n
 flutter run
 ```
 
-Android, iOS, web, Windows, macOS ve Linux hedefleri projede mevcut.
-
-## Proje yapısı
-
 ```
 lib/
-├── main.dart                  # Uygulama girişi, dil ve tema ayarları
-├── theme/app_theme.dart       # Renkler ve tema
-├── models/
-│   ├── coffee_recipe.dart     # Tarif modeli + örnek tarifler
-│   └── brew_log.dart          # Demleme kaydı modeli
-├── screens/
-│   ├── home_screen.dart       # Alt menülü ana ekran
-│   ├── recipes_screen.dart    # Tarif listesi
-│   ├── recipe_detail_screen.dart
-│   ├── brew_log_screen.dart   # Günlük listesi
-│   └── add_brew_log_screen.dart
-└── l10n/                      # app_tr.arb, app_en.arb ve üretilen dosyalar
+├── main.dart              Uygulama girişi, dil ve tema ayarları
+├── theme/                 Renkler ve tema
+├── models/                Tarif ve demleme kaydı modelleri
+├── screens/               Tarifler, tarif detayı, günlük, yeni kayıt
+└── l10n/                  app_tr.arb, app_en.arb
 ```
 
-## Yol haritası
-
-- [ ] Demleme kayıtlarını cihazda kalıcı saklama
-- [ ] Daha fazla tarif (V60, Chemex, French press…)
-- [ ] Ekranlardaki sabit metinleri de çeviri dosyalarına taşıma
-- [ ] Ayarlar ekranı
+</details>
 
 ---
 
-## English
+<sub>**English** · A small Flutter app with step-by-step coffee recipes and a personal brew log (coffee, bean, rating out of 5, tasting notes). Turkish and English UI. MVP: brew logs are kept in memory for now.</sub>
 
-**Espresso Günlüğü** ("Espresso Journal") is a small Flutter app with two tabs: step-by-step coffee recipes, and a brew log where you record the coffee, the bean/origin, a rating out of 5 and tasting notes. The UI is available in Turkish and English. It is an MVP: brew logs are kept in memory only for now.
-
-Run it with `flutter pub get`, `flutter gen-l10n` and `flutter run`.
-
-## Geliştirici
-
-[Namo Yazılım](https://github.com/dnzrcpbykl) · recep.baykal@yahoo.com
+<sub>Geliştirici: [Namo Yazılım](https://github.com/dnzrcpbykl)</sub>
